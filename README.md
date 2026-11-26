@@ -21,6 +21,6 @@ Apri `index.html` nel browser, oppure esegui `python3 -m http.server` e vai su h
 
 ## Aggiornamento
 
-Vedi la pagina "Metodo e fonti". In breve: aggiungi una riga in `data/polls.js` per ogni nuova media dei sondaggi e nuove dichiarazioni in `data/declarations.js`. Ogni voce deve avere una data e un link alla fonte.
+Vedi la pagina "Metodo e fonti". In breve: aggiungi una riga in `data/polls.js` per ogni nuova media dei sondaggi e nuove dichiarazioni in `data/declarations.js`; le verifiche dei fatti vanno in `data/factchecks.js` e i dati dei grafici tematici in `data/charts.js`. Ogni voce deve avere una data e un link alla fonte.
 
 Fotografia aggiornata al 26 novembre 2026.

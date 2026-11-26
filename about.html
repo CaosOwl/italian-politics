@@ -24,10 +24,18 @@
 <p>Per la legge sulla <em>par condicio</em>, i sondaggi non possono essere pubblicati nei 15 giorni precedenti il voto.</p></div>
 <div class="card"><h3>Limiti e correzioni</h3>
 <p>Questa è una fotografia aggiornata al <strong>26 novembre 2026</strong>. La politica italiana cambia in fretta: le coalizioni sono ancora in formazione, la data del voto non è fissata e la legge elettorale è al vaglio dei tribunali. Quando non è stata trovata una posizione chiara, il partito è stato omesso invece di tirare a indovinare. Se trovi un errore, apri una issue o una pull request nel <a href="https://github.com/CaosOwl/italian-politics" target="_blank" rel="noopener">repository</a>.</p></div>
+<div class="card"><h3>Fact-checking</h3>
+<p>La sezione <a href="factcheck.html">Fact-checking</a> non produce verifiche proprie: raccoglie quelle pubblicate da redazioni indipendenti, soprattutto <a href="https://pagellapolitica.it/" target="_blank" rel="noopener">Pagella Politica</a>, e ne riassume il giudizio su una scala comune (falso, fuorviante, esagerato, impreciso, vero). Ogni scheda indica la data dell'affermazione, quella della verifica e il link alla fonte.</p>
+<p>Abbiamo cercato verifiche per tutti i partiti principali. Il numero di schede per partito dipende però da quante affermazioni sono state verificate dalle redazioni, quindi non va letto come una misura di affidabilità. Una affermazione falsa non implica la volontà di mentire.</p></div>
+<div class="card"><h3>Grafici e colori</h3>
+<p>I grafici sono disegnati in SVG senza librerie esterne. Ogni grafico ha etichette dirette dei valori, una legenda quando le serie sono più di una e una tabella con i dati. Si può leggere con il mouse o con la tastiera (tasto Tab e frecce ←/→ sulle linee).</p>
+<p>La tavolozza va dal blu al verde-giallo. Per i partiti i colori sono scelti in modo che serie vicine restino distinguibili anche con daltonismo. Nel grafico a linee, Futuro Nazionale, AVS, Lega e Azione usano anche linee tratteggiate o punteggiate, perché con otto partiti la sola tinta non basta. I colori non hanno alcun significato politico.</p></div>
 </div>
 <h2>Come aggiornare il sito</h2>
 <div class="card"><p>Tutti i contenuti sono in semplici file di dati JavaScript; non serve alcuna compilazione.</p>
 <ul>
+<li><code>data/factchecks.js</code>: le affermazioni verificate (party, who, date, claim, verdict, truth, src).</li>
+<li><code>data/charts.js</code>: i dati dei grafici tematici (sbarchi, gas, seggi, scenari, gradimento), ciascuno con fonte.</li>
 <li><code>data/polls.js</code> – aggiungi un oggetto in fondo a <code>series</code> per ogni nuova Supermedia (data <code>d</code>, id dei partiti, eventuali totali di coalizione <code>cl</code>/<code>cdx</code>, link <code>src</code>). Grafici e tabelle si aggiornano da soli.</li>
 <li><code>data/declarations.js</code> – aggiungi una dichiarazione con <code>party</code>, <code>who</code>, <code>role</code>, <code>topic</code>, <code>date</code>, citazione <code>q</code>, contesto <code>ctx</code> e fonte <code>src</code>.</li>
 <li><code>data/topics.js</code> – modifica le posizioni per tema e partito; ognuna richiede almeno una fonte.</li>
@@ -42,6 +50,8 @@
 <script src="data/topics.js"></script>
 <script src="data/declarations.js"></script>
 <script src="data/polls.js"></script>
+<script src="data/charts.js"></script>
+<script src="data/factchecks.js"></script>
 <script src="assets/app.js"></script>
 </body>
 </html>
