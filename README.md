@@ -1,31 +1,26 @@
-# Italian Politics Explained
+# Politica Italiana Spiegata
 
-A non-partisan static website summarising Italian politics ahead of the 2027 general election:
+Sito statico e apartitico che riassume la politica italiana in vista delle elezioni politiche del 2027:
 
-- **Overview** – key facts, the two coalitions, the new "Stabilicum" electoral law, a 2026 timeline
-- **Parties** – profile of each party (leader, coalition, EU group, 2022 result, poll average, 2026 developments)
-- **Positions by topic** – Ukraine, Israel–Palestine, other conflicts & defence, immigration, rights, economy, pensions, energy
-- **Key statements** – representative quotes from leaders, original Italian + English, each with date and source link (filterable)
-- **Polls** – interactive trend of the Supermedia YouTrend/AGI average, coalition trend, latest polls, reference results, full data table
+- **Panoramica** – dati chiave, i due schieramenti, la nuova legge elettorale "Stabilicum", cronologia del 2026
+- **Partiti** – scheda di ogni partito (leader, coalizione, gruppo europeo, risultato 2022, media dei sondaggi, novità del 2026)
+- **Posizioni per tema** – Ucraina, Israele–Palestina, altri conflitti e difesa, immigrazione, diritti, economia, pensioni, energia
+- **Dichiarazioni** – citazioni rappresentative dei leader, ciascuna con data, contesto e link alla fonte (filtrabili)
+- **Sondaggi** – andamento interattivo della Supermedia YouTrend/AGI, coalizioni, ultimi sondaggi, risultati di riferimento, tabella completa
 
-No build step and no external dependencies: plain HTML/CSS/JS, with data in `data/*.js`.
+Nessuna compilazione e nessuna dipendenza esterna: HTML/CSS/JS puri, con i dati in `data/*.js`.
 
-## Publish on GitHub Pages
+## Pubblicazione su GitHub Pages
 
-```bash
-git remote add origin https://github.com/<your-user>/italian-politics.git
-git push -u origin main
-```
+Su GitHub: **Settings → Pages → Build and deployment → Source: Deploy from a branch → `main` / root**.
+Il sito sarà su `https://caosowl.github.io/italian-politics/`.
 
-Then on GitHub: **Settings → Pages → Build and deployment → Source: Deploy from a branch → `main` / root**.
-The site will be at `https://<your-user>.github.io/italian-politics/`.
+## Anteprima in locale
 
-## Preview locally
+Apri `index.html` nel browser, oppure esegui `python3 -m http.server` e vai su http://localhost:8000.
 
-Open `index.html` directly in a browser, or run `python3 -m http.server` and visit http://localhost:8000.
+## Aggiornamento
 
-## Updating
+Vedi la pagina "Metodo e fonti". In breve: aggiungi una riga in `data/polls.js` per ogni nuova media dei sondaggi e nuove dichiarazioni in `data/declarations.js`. Ogni voce deve avere una data e un link alla fonte.
 
-See `about.html` ("How to update the site"). In short: add a row to `data/polls.js` for each new poll average, and add statements to `data/declarations.js`. Every entry must have a date and a source link.
-
-Content snapshot: 26 November 2026.
+Fotografia aggiornata al 26 novembre 2026.

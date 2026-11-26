@@ -1,18 +1,18 @@
-/* Voting-intention data.
-   SERIES: Supermedia YouTrend/AGI (weighted average of national polls), by publication date.
-   null = not reported by that edition / party not yet polled.
-   A few values marked in DERIVED were back-calculated from the change shown in the next edition. */
+/* Intenzioni di voto.
+   series: Supermedia YouTrend/AGI (media ponderata dei sondaggi nazionali), per data di pubblicazione.
+   Valore assente = non riportato in quell'edizione / partito non ancora rilevato.
+   Le righe con derived:true hanno alcuni valori ricostruiti dalla variazione indicata nell'edizione successiva. */
 window.POLLS = {
   updated: "2026-11-26",
   source: {t:"Supermedia YouTrend/AGI", u:"https://www.agi.it/tag/supermedia-agi-youtrend/"},
   elections: [
-    {label:"General election 2022 (Chamber, proportional)", date:"2022-09-25",
+    {label:"Elezioni politiche 2022 (Camera, proporzionale)", date:"2022-09-25",
      v:{fdi:26.0, pd:19.1, m5s:15.4, lega:8.8, fi:8.1, az:7.8, avs:3.6, pe:2.8, nm:0.9},
-     note:"Azione and Italia Viva ran as a joint list (7.8%). Coalitions: centre-right 43.8%, centre-left 26.1%.",
-     src:{t:"Wikipedia – 2022 Italian general election", u:"https://en.wikipedia.org/wiki/Opinion_polling_for_the_next_Italian_general_election"}},
-    {label:"European election 2024", date:"2024-06-09",
+     note:"Azione e Italia Viva si presentarono in lista unica (7,8%). Coalizioni: centrodestra 43,8%, centrosinistra 26,1%.",
+     src:{t:"Wikipedia – sondaggi per le prossime elezioni politiche", u:"https://en.wikipedia.org/wiki/Opinion_polling_for_the_next_Italian_general_election"}},
+    {label:"Elezioni europee 2024", date:"2024-06-09",
      v:{fdi:28.8, pd:24.1, m5s:10.0, fi:9.6, lega:9.0, avs:6.8, az:3.4},
-     note:"FI ran together with Noi Moderati; Italia Viva and +Europa ran together as Stati Uniti d'Europa (3.8%)."}
+     note:"FI si presentò con Noi Moderati; Italia Viva e +Europa insieme come Stati Uniti d'Europa (3,8%)."}
   ],
   series: [
     {d:"2025-10-30", fdi:30.5, pd:21.8, m5s:12.2, fi:9.2, lega:8.5, avs:6.6, az:3.3, iv:2.5, pe:1.8, nm:0.8, src:"https://www.agi.it/politica/news/2025-10-30/sondaggi-fratelli-italia-pd-lega-m5s-33931333/"},
@@ -42,22 +42,22 @@ window.POLLS = {
     {d:"2026-11-12", fdi:27.5, pd:20.4, m5s:13.0, fi:7.2, lega:5.8, avs:6.2, fn:6.6, az:3.1, iv:2.3, pe:1.4, nm:1.1, pld:1.2, scn:1.0, src:"https://quifinanza.it/politica/sondaggi-politici-14-novembre-2026/1024271/amp/"}
   ],
   latest: [
-    {pollster:"SWG for TG La7", field:"11–16 Nov 2026", pub:"2026-11-16", n:1200,
+    {pollster:"SWG for TG La7", field:"11–16 nov 2026", pub:"2026-11-16", n:1200,
      v:{fdi:28.6, pd:20.7, m5s:12.5, fi:7.1, avs:6.2, fn:5.8, lega:5.7, az:3.1, iv:2.4, pe:1.3, nm:1.1, scn:1.1},
-     coal:"Centre-left 44.9% · Centre-right 43.6% (28% undecided/non-expressed)",
+     coal:"Centrosinistra 44,9% · Centrodestra 43,6% (28% indecisi/non si esprimono)",
      src:"https://quifinanza.it/politica/sondaggi-politici-18-novembre-2026/1024783/"},
-    {pollster:"Supermedia YouTrend/AGI (average of 12 polls)", field:"29 Oct – 11 Nov 2026", pub:"2026-11-12", n:null,
+    {pollster:"Supermedia YouTrend/AGI (media di 12 sondaggi)", field:"29 ott – 11 nov 2026", pub:"2026-11-12", n:null,
      v:{fdi:27.5, pd:20.4, m5s:13.0, fi:7.2, fn:6.6, avs:6.2, lega:5.8, az:3.1, iv:2.3, pe:1.4, pld:1.2, nm:1.1, scn:1.0},
-     coal:"Sums reported by QuiFinanza: centre-left (PD, M5S, AVS, IV, +E) 43.3% · centre-right (FdI, FI, Lega, NM, ScN) 42.6%, or 43.8% with PLD",
+     coal:"Somme riportate da QuiFinanza: centrosinistra (PD, M5S, AVS, IV, +E) 43,3% · centrodestra (FdI, FI, Lega, NM, ScN) 42,6%, oppure 43,8% con il PLD",
      src:"https://quifinanza.it/politica/sondaggi-politici-14-novembre-2026/1024271/amp/"},
-    {pollster:"SWG for TG La7", field:"28 Oct – 2 Nov 2026", pub:"2026-11-02", n:1200,
+    {pollster:"SWG for TG La7", field:"28 ott – 2 nov 2026", pub:"2026-11-02", n:1200,
      v:{fdi:29.0, pd:20.6, m5s:12.6, fi:7.2, avs:6.2, fn:5.8, lega:5.5, az:3.1, iv:2.2, pe:1.3},
      coal:"", src:"https://quifinanza.it/politica/sondaggi-politici-4-novembre-2026/1022610/amp/"},
-    {pollster:"Ipsos (Corriere della Sera)", field:"26–29 Oct 2026", pub:"2026-10-31", n:1000,
+    {pollster:"Ipsos (Corriere della Sera)", field:"26–29 ott 2026", pub:"2026-10-31", n:1000,
      v:{fdi:26.7, pd:19.9, m5s:14.9, fn:7.9, fi:6.3, avs:6.3, lega:5.6, az:3.0, iv:2.0, pe:1.8, nm:0.8},
-     coal:"Centre-left 44.9% · Centre-right 39.4% (as tabulated on Wikipedia)",
+     coal:"Centrosinistra 44,9% · Centrodestra 39,4% (come riportato su Wikipedia)",
      src:"https://en.wikipedia.org/wiki/Opinion_polling_for_the_next_Italian_general_election"}
   ],
-  referendum: {date:"2026-03-23", title:"Constitutional referendum on the justice reform (separation of careers)", no:53.7, yes:46.3, turnout:"≈58.9%",
+  referendum: {date:"2026-03-23", title:"Referendum costituzionale sulla riforma della giustizia (separazione delle carriere)", no:53.7, yes:46.3, turnout:"≈58,9%",
     src:"https://www.ilgiorno.it/politica/referendum-risultati-no-si-bocciata-riforma-nordio-kpvukuhu"}
 };

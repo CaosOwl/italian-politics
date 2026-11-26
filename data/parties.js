@@ -1,142 +1,142 @@
-/* Party profiles. Figures: 2022 = Chamber proportional vote (25 Sep 2022);
-   poll = Supermedia YouTrend/AGI of 12 Nov 2026 (latest available at time of writing). */
+/* Schede dei partiti. Dati: 2022 = voto proporzionale Camera (25 set 2022);
+   sondaggio = Supermedia YouTrend/AGI del 12 nov 2026 (l'ultima disponibile al momento della stesura). */
 window.PARTIES = [
   {
     id: "fdi", name: "Fratelli d'Italia", short: "FdI", color: 1,
-    leader: "Giorgia Meloni (President of the Council of Ministers)",
-    coalition: "Centre-right (governing)", euGroup: "ECR",
+    leader: "Giorgia Meloni (Presidente del Consiglio)",
+    coalition: "Centrodestra (al governo)", euGroup: "ECR",
     r2022: 26.0, r2024eu: 28.8, poll: 27.5,
-    summary: "National-conservative party and the largest force in Parliament. Leads the government in office since October 2022, which on 4 September 2026 became the longest-lasting of the Italian Republic. Still first in every poll, but down from ~30% at the start of 2026 after the defeat in the March justice referendum and the rise of Roberto Vannacci's Futuro Nazionale on its right.",
+    summary: "Partito nazional-conservatore e prima forza in Parlamento. Guida il governo in carica dall'ottobre 2022, che il 4 settembre 2026 è diventato il più longevo della storia della Repubblica. È primo in tutti i sondaggi, ma è sceso dal 30% circa di inizio 2026 dopo la sconfitta al referendum sulla giustizia di marzo e la crescita, alla sua destra, di Futuro Nazionale di Roberto Vannacci.",
     developments: [
-      "23 Mar 2026 – The constitutional justice reform (separation of judges' and prosecutors' careers) is rejected in the referendum: No 53.7%, turnout about 59%.",
-      "14 Apr 2026 – The government suspends the automatic renewal of the Italy–Israel defence memorandum.",
-      "23 Sep 2026 – Final approval of the nuclear-energy delegation law.",
-      "8 Oct 2026 – Final approval of the new electoral law (\"Stabilicum\"), proposed by FdI group leader Galeazzo Bignami.",
-      "28 Oct 2026 – Council of Ministers approves the 2027 budget bill (about €26bn)."
+      "23 mar 2026 – La riforma costituzionale della giustizia (separazione delle carriere) è bocciata al referendum: No 53,7%, affluenza circa 59%.",
+      "14 apr 2026 – Il governo sospende il rinnovo automatico del memorandum di difesa Italia–Israele.",
+      "23 set 2026 – Approvazione definitiva della legge delega sul nucleare.",
+      "8 ott 2026 – Approvazione definitiva della nuova legge elettorale (\"Stabilicum\"), primo firmatario il capogruppo FdI Galeazzo Bignami.",
+      "28 ott 2026 – Il Consiglio dei ministri approva il disegno di legge di bilancio 2027 (circa 26 miliardi)."
     ]
   },
   {
     id: "pd", name: "Partito Democratico", short: "PD", color: 2,
-    leader: "Elly Schlein (Secretary)",
-    coalition: "Centre-left \"campo largo\" (opposition)", euGroup: "S&D",
+    leader: "Elly Schlein (Segretaria)",
+    coalition: "Centrosinistra \"campo largo\" (opposizione)", euGroup: "S&D",
     r2022: 19.1, r2024eu: 24.1, poll: 20.4,
-    summary: "Main centre-left party and pillar of the \"campo largo\" with M5S and AVS. Schlein is a candidate for the coalition primaries planned for February 2027. The party is internally split between the leadership and a reformist minority, especially on Ukraine and Israel; two prominent figures left in 2026.",
+    summary: "Principale partito del centrosinistra e pilastro del \"campo largo\" con M5S e AVS. Schlein è candidata alle primarie di coalizione previste per febbraio 2027. Il partito è diviso tra la segreteria e una minoranza riformista, soprattutto su Ucraina e Israele; nel 2026 lo hanno lasciato due figure di rilievo.",
     developments: [
-      "4 Jun 2026 – MEP and EP Vice-President Pina Picierno leaves the PD and founds \"Spazio Pubblico\", allied with Azione.",
-      "30 Oct 2026 – PD, M5S and AVS agree a roadmap: common programme by end of November, primaries in February 2027.",
-      "17 Nov 2026 – PD votes against the antisemitism (IHRA) law; five reformists abstain. On 18 Nov former MP Emanuele Fiano leaves the party in protest."
+      "4 giu 2026 – L'eurodeputata e vicepresidente del Parlamento europeo Pina Picierno lascia il PD e fonda \"Spazio Pubblico\", alleata di Azione.",
+      "30 ott 2026 – PD, M5S e AVS fissano la tabella di marcia: programma comune entro fine novembre, primarie a febbraio 2027.",
+      "17 nov 2026 – Il PD vota contro la legge sull'antisemitismo (definizione IHRA); cinque riformisti si astengono. Il 18 novembre l'ex deputato Emanuele Fiano lascia il partito in segno di protesta."
     ]
   },
   {
     id: "m5s", name: "Movimento 5 Stelle", short: "M5S", color: 3,
-    leader: "Giuseppe Conte (President)",
-    coalition: "Centre-left \"campo largo\" (opposition)", euGroup: "The Left",
+    leader: "Giuseppe Conte (Presidente)",
+    coalition: "Centrosinistra \"campo largo\" (opposizione)", euGroup: "The Left",
     r2022: 15.4, r2024eu: 10.0, poll: 13.0,
-    summary: "Populist-progressive movement led by former PM Giuseppe Conte. Part of the campo largo but with the sharpest differences from the PD on foreign policy: it opposes further military aid to Ukraine. Its relaunched \"Reddito 2.0\" (new citizenship income) entered the coalition programme in November 2026, and it gained about a point in the polls that month.",
+    summary: "Movimento populista-progressista guidato dall'ex presidente del Consiglio Giuseppe Conte. Fa parte del campo largo ma è il partito più distante dal PD in politica estera: è contrario a nuovi aiuti militari all'Ucraina. Il suo \"Reddito 2.0\" (nuovo reddito di cittadinanza) è entrato nel programma di coalizione a novembre 2026, mese in cui il Movimento ha guadagnato circa un punto nei sondaggi.",
     developments: [
-      "19–20 Sep 2026 – \"Nova\" programme assembly in Milan votes the 20 points to bring to the coalition table, including the Reddito 2.0.",
-      "Aug–Sep 2026 – Conte says M5S will not vote new military aid to Kyiv and that the issue can be settled by the coalition primaries.",
-      "Nov 2026 – Agreement in the campo largo on a guaranteed minimum income replacing the old Reddito di cittadinanza."
+      "19–20 set 2026 – L'assemblea di programma \"Nova\" a Milano vota i 20 punti da portare al tavolo della coalizione, tra cui il Reddito 2.0.",
+      "Ago–set 2026 – Conte dice che il M5S non voterà nuovi aiuti militari a Kiev e che la questione può essere decisa dalle primarie.",
+      "Nov 2026 – Accordo nel campo largo su un reddito minimo garantito che sostituisce il vecchio Reddito di cittadinanza."
     ]
   },
   {
     id: "fi", name: "Forza Italia", short: "FI", color: 4,
-    leader: "Antonio Tajani (Secretary, Deputy PM and Foreign Minister)",
-    coalition: "Centre-right (governing)", euGroup: "EPP",
+    leader: "Antonio Tajani (Segretario, vicepresidente del Consiglio e ministro degli Esteri)",
+    coalition: "Centrodestra (al governo)", euGroup: "PPE",
     r2022: 8.1, r2024eu: 9.6, poll: 7.2,
-    summary: "Liberal-conservative, pro-European party founded by Silvio Berlusconi. The most moderate member of the coalition: it pushes for a citizenship reform for children who complete ten years of school (\"Ius scholae / Ius Italiae\"), backs a national end-of-life law and firmly supports Ukraine. Firmly opposed to an alliance with Vannacci.",
+    summary: "Partito liberal-conservatore ed europeista fondato da Silvio Berlusconi. È il membro più moderato della coalizione: propone la cittadinanza per i minori che completano dieci anni di scuola (\"Ius scholae / Ius Italiae\"), sostiene una legge nazionale sul fine vita e appoggia con decisione l'Ucraina. Contrario a un'alleanza con Vannacci.",
     developments: [
-      "Feb 2026 – Tajani represents Italy as an observer at the first meeting of Trump's Board of Peace for Gaza.",
-      "Jun 2026 – FI (Sen. Stefania Craxi) sends the end-of-life bill back to committee in search of a shared text.",
-      "Energy minister Gilberto Pichetto Fratin (FI) authored the nuclear law approved on 23 Sep 2026."
+      "Feb 2026 – Tajani rappresenta l'Italia come osservatore alla prima riunione del Board of Peace di Trump per Gaza.",
+      "Giu 2026 – FI (sen. Stefania Craxi) rimanda in commissione il ddl sul fine vita per cercare un testo condiviso.",
+      "Il ministro dell'Ambiente e della Sicurezza energetica Gilberto Pichetto Fratin (FI) è l'autore della legge sul nucleare approvata il 23 set 2026."
     ]
   },
   {
     id: "fn", name: "Futuro Nazionale", short: "FN", color: 5,
-    leader: "Roberto Vannacci (President)",
-    coalition: "Outside both coalitions (talks with centre-right)", euGroup: "Europe of Sovereign Nations",
+    leader: "Roberto Vannacci (Presidente)",
+    coalition: "Fuori da entrambe le coalizioni (dialogo con il centrodestra)", euGroup: "Europa delle Nazioni Sovrane",
     r2022: null, r2024eu: null, poll: 6.6,
-    summary: "Hard-right party founded in February 2026 by retired general and MEP Roberto Vannacci after he left the Lega. Peaked at 7.7% in the September 2026 averages, then fell back. Its programme centres on \"remigration\", a sovereigntist stance towards the EU, ending arms to Ukraine and traditional family values. Vannacci says he will join Meloni only with a written agreement.",
+    summary: "Partito di destra radicale fondato a febbraio 2026 dal generale in congedo ed eurodeputato Roberto Vannacci dopo l'uscita dalla Lega. Ha toccato il 7,7% nelle medie di settembre 2026, per poi calare. Il programma ruota attorno alla \"remigrazione\", a una linea sovranista verso l'UE, allo stop alle armi all'Ucraina e ai valori della famiglia tradizionale. Vannacci dice che si alleerà con Meloni solo con un accordo scritto.",
     developments: [
-      "3–10 Feb 2026 – Vannacci leaves the Lega; the party statute is registered with a notary.",
-      "13–14 Jun 2026 – Constituent assembly in Rome.",
-      "11–24 Aug 2026 – First two parts of the programme (\"Base Ideologica e Programmatica 2027–2037\") published.",
-      "8 Oct 2026 – FN MPs abstain on the final vote of the electoral law."
+      "3–10 feb 2026 – Vannacci lascia la Lega; lo statuto del partito viene depositato dal notaio.",
+      "13–14 giu 2026 – Assemblea costituente a Roma.",
+      "11–24 ago 2026 – Pubblicate le prime due parti del programma (\"Base Ideologica e Programmatica 2027–2037\").",
+      "8 ott 2026 – I parlamentari di FN si astengono nel voto finale sulla legge elettorale."
     ]
   },
   {
     id: "avs", name: "Alleanza Verdi e Sinistra", short: "AVS", color: 6,
-    leader: "Angelo Bonelli (Europa Verde) & Nicola Fratoianni (Sinistra Italiana)",
-    coalition: "Centre-left \"campo largo\" (opposition)", euGroup: "Greens/EFA & The Left",
+    leader: "Angelo Bonelli (Europa Verde) e Nicola Fratoianni (Sinistra Italiana)",
+    coalition: "Centrosinistra \"campo largo\" (opposizione)", euGroup: "Verdi/ALE e The Left",
     r2022: 3.6, r2024eu: 6.8, poll: 6.2,
-    summary: "Green-left alliance and the most left-wing component of the campo largo. Pushes for a wealth tax on the very rich, a \"social bill\" for energy, opposes nuclear power and military aid to Ukraine, and has been the most outspoken party on Gaza.",
+    summary: "Alleanza rosso-verde e componente più a sinistra del campo largo. Chiede una patrimoniale sui super-ricchi e una \"bolletta sociale\" per l'energia, è contraria al nucleare e agli aiuti militari all'Ucraina ed è stata la forza più netta su Gaza.",
     developments: [
-      "Oct 2026 – Presents the \"bolletta sociale\" energy package and a proposal for a progressive tax on the super-rich.",
-      "Nov 2026 – Bonelli and Fratoianni say that without a wealth tax in the programme there is no point in primaries or a coalition."
+      "Ott 2026 – Presenta il pacchetto energia \"bolletta sociale\" e una proposta di imposta progressiva sui super-ricchi.",
+      "Nov 2026 – Bonelli e Fratoianni affermano che senza patrimoniale nel programma non ha senso fare primarie né coalizione."
     ]
   },
   {
     id: "lega", name: "Lega", short: "Lega", color: 7,
-    leader: "Matteo Salvini (Federal Secretary, Deputy PM and Infrastructure Minister)",
-    coalition: "Centre-right (governing)", euGroup: "Patriots for Europe",
+    leader: "Matteo Salvini (Segretario federale, vicepresidente del Consiglio e ministro delle Infrastrutture)",
+    coalition: "Centrodestra (al governo)", euGroup: "Patrioti per l'Europa",
     r2022: 8.8, r2024eu: 9.0, poll: 5.8,
-    summary: "Right-wing populist party with roots in northern autonomism. Hit hardest by Vannacci's split, it dropped below 6% and was overtaken by FN in July 2026. Salvini was re-elected at an extraordinary congress in October 2026 on a platform of stopping money and arms to Ukraine and blocking the rise in the pension age.",
+    summary: "Partito della destra populista con radici nell'autonomismo del Nord. È il più colpito dalla scissione di Vannacci: è sceso sotto il 6% ed è stato superato da FN a luglio 2026. Salvini è stato rieletto in un congresso straordinario a ottobre 2026 con la linea dello stop a soldi e armi all'Ucraina e del blocco dell'aumento dell'età pensionabile.",
     developments: [
-      "Feb 2026 – Vannacci, a Lega vice-secretary, leaves to found Futuro Nazionale.",
-      "23–25 Oct 2026 – Extraordinary congress in Milan: Salvini re-elected (4th time) against Massimo Garavaglia; new symbol \"Lega Italia federale\".",
-      "5 Nov 2026 – Lega minister Calderoli votes against the government's challenge to Veneto's end-of-life law; Salvini does not take part in the vote.",
-      "17 Nov 2026 – Senate group leader Massimiliano Romeo replaced by Marco Dreosto."
+      "Feb 2026 – Vannacci, vicesegretario della Lega, esce per fondare Futuro Nazionale.",
+      "23–25 ott 2026 – Congresso straordinario a Milano: Salvini rieletto (quarta volta) contro Massimo Garavaglia; nuovo simbolo \"Lega Italia federale\".",
+      "5 nov 2026 – Il ministro leghista Calderoli vota contro l'impugnazione della legge veneta sul fine vita; Salvini non partecipa al voto.",
+      "17 nov 2026 – Il capogruppo al Senato Massimiliano Romeo è sostituito da Marco Dreosto."
     ]
   },
   {
     id: "az", name: "Azione", short: "Azione", color: 8,
-    leader: "Carlo Calenda (Secretary)",
-    coalition: "Independent centre (outside both coalitions)", euGroup: "Renew Europe",
-    r2022: 7.8, r2022note: "joint list with Italia Viva", r2024eu: 3.4, poll: 3.1,
-    summary: "Liberal, pro-European centrist party running against what Calenda calls \"bipopulismo\" (populists on both sides). Allied since summer 2026 with Pina Picierno's Spazio Pubblico; polled jointly as \"Azione con Spazio Pubblico\". Pro-nuclear (it voted for the nuclear law) and strongly pro-Ukraine. (The 2022 figure is the joint Azione–Italia Viva list.)",
+    leader: "Carlo Calenda (Segretario)",
+    coalition: "Centro indipendente (fuori da entrambe le coalizioni)", euGroup: "Renew Europe",
+    r2022: 7.8, r2022note: "lista unica con Italia Viva", r2024eu: 3.4, poll: 3.1,
+    summary: "Partito centrista, liberale ed europeista che si propone contro quello che Calenda chiama \"bipopulismo\". Dall'estate 2026 è alleato con Spazio Pubblico di Pina Picierno; nei sondaggi compare come \"Azione con Spazio Pubblico\". Favorevole al nucleare (ha votato la legge) e nettamente pro-Ucraina. (Il dato 2022 è quello della lista unica Azione–Italia Viva.)",
     developments: [
-      "Jun–Jul 2026 – Partnership with Spazio Pubblico.",
-      "23 Sep 2026 – Votes in favour of the nuclear law.",
-      "17 Nov 2026 – Votes in favour of the antisemitism law."
+      "Giu–lug 2026 – Alleanza con Spazio Pubblico.",
+      "23 set 2026 – Vota a favore della legge sul nucleare.",
+      "17 nov 2026 – Vota a favore della legge sull'antisemitismo."
     ]
   },
   {
     id: "iv", name: "Italia Viva – Casa Riformista", short: "IV", color: null,
     leader: "Matteo Renzi",
-    coalition: "Centre-left (reformist wing, outside the M5S-PD-AVS core)", euGroup: "Renew Europe",
+    coalition: "Centrosinistra (ala riformista, fuori dal nucleo PD-M5S-AVS)", euGroup: "Renew Europe",
     r2022: null, r2024eu: null, poll: 2.3,
-    summary: "Centrist party of former PM Matteo Renzi, organising a wider \"Casa Riformista\" list. Renzi says he is \"not part of the campo largo\" but that the centre-left cannot win without a reformist component. Conte (M5S) has repeatedly objected to his inclusion.",
+    summary: "Partito centrista dell'ex presidente del Consiglio Matteo Renzi, che sta organizzando una lista più ampia, \"Casa Riformista\". Renzi dice di \"non far parte del campo largo\" ma che il centrosinistra non può vincere senza una componente riformista. Conte (M5S) si è più volte opposto al suo ingresso.",
     developments: [
-      "Jul 2026 – Parliamentary groups renamed \"Italia Viva – Casa Riformista\".",
-      "23 Sep 2026 – Abstains on the nuclear law. 17 Nov 2026 – votes for the antisemitism law."
+      "Lug 2026 – I gruppi parlamentari diventano \"Italia Viva – Casa Riformista\".",
+      "23 set 2026 – Si astiene sulla legge sul nucleare. 17 nov 2026 – vota a favore della legge sull'antisemitismo."
     ]
   },
   {
     id: "pe", name: "+Europa", short: "+Europa", color: null,
-    leader: "Riccardo Magi (Secretary)",
-    coalition: "Centre-left", euGroup: "Renew Europe",
+    leader: "Riccardo Magi (Segretario)",
+    coalition: "Centrosinistra", euGroup: "Renew Europe",
     r2022: 2.8, r2024eu: null, poll: 1.4,
-    summary: "Liberal-radical, federalist party. Strongly pro-Ukraine and pro-EU; with AVS it is pushing for cannabis legalisation in the centre-left programme. Called the new electoral law a \"torsione antidemocratica\"."
+    summary: "Partito liberale, radicale e federalista. Nettamente pro-Ucraina ed europeista; insieme ad AVS chiede la legalizzazione della cannabis nel programma del centrosinistra. Ha definito la nuova legge elettorale una \"torsione antidemocratica\"."
   },
   {
     id: "nm", name: "Noi Moderati", short: "NM", color: null,
-    leader: "Maurizio Lupi (President), Mara Carfagna (Secretary)",
-    coalition: "Centre-right (governing)", euGroup: "EPP (affiliated)",
+    leader: "Maurizio Lupi (Presidente), Mara Carfagna (Segretaria)",
+    coalition: "Centrodestra (al governo)", euGroup: "PPE (affiliato)",
     r2022: 0.9, r2024eu: null, poll: 1.1,
-    summary: "Christian-democratic centrist component of the centre-right, enlarged by the \"Centro popolare\" of Carfagna and Mariastella Gelmini. Pro-Ukraine, pro-nuclear, and focused on winning back moderate voters who abstain."
+    summary: "Componente centrista e di ispirazione cristiano-democratica del centrodestra, allargata al \"Centro popolare\" di Carfagna e Mariastella Gelmini. Pro-Ucraina, favorevole al nucleare, punta a riconquistare gli elettori moderati che si astengono."
   },
   {
     id: "pld", name: "Partito Liberaldemocratico", short: "PLD", color: null,
-    leader: "Luigi Marattin (Secretary)",
-    coalition: "Undecided – talks with the centre-right", euGroup: "—",
+    leader: "Luigi Marattin (Segretario)",
+    coalition: "Indeciso – dialogo con il centrodestra", euGroup: "—",
     r2022: null, r2024eu: null, poll: 1.2,
-    summary: "Liberal party founded in March 2025 by economist Luigi Marattin (ex-PD, ex-IV). On 3 Nov 2026 its national direction voted 26–21 to open talks with the centre-right; a minority led by president Andrea Marcucci wants to stay in the independent centre, so a split is possible."
+    summary: "Partito liberale fondato a marzo 2025 dall'economista Luigi Marattin (ex PD, ex IV). Il 3 nov 2026 la direzione nazionale ha votato 26 a 21 per aprire interlocuzioni con il centrodestra; una minoranza guidata dal presidente Andrea Marcucci vuole restare nel centro indipendente, ed è possibile una scissione."
   },
   {
     id: "scn", name: "Sud chiama Nord – Sindaci d'Italia", short: "ScN", color: null,
-    leader: "Cateno De Luca (spokesperson; mayor of Taormina)",
-    coalition: "Centre-right (joined Oct 2026)", euGroup: "—",
+    leader: "Cateno De Luca (portavoce; sindaco di Taormina)",
+    coalition: "Centrodestra (dall'ottobre 2026)", euGroup: "—",
     r2022: null, r2024eu: null, poll: 1.0,
-    summary: "Sicilian civic/autonomist movement which, together with the new \"Sindaci d'Italia\" network of mayors, joined the centre-right in October 2026. Meloni welcomed the alliance by video message to its convention in Rome."
+    summary: "Movimento civico-autonomista siciliano che, insieme alla nuova rete di sindaci \"Sindaci d'Italia\", è entrato nel centrodestra a ottobre 2026. Meloni ha salutato l'alleanza con un videomessaggio alla convention di Roma."
   }
 ];
