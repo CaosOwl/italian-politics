@@ -44,6 +44,11 @@ window.CONTEXT = {
     {d:"2026-10-30", t:"PD, M5S e AVS fissano la tabella di marcia: programma comune a novembre, primarie a febbraio 2027.", u:"https://www.avvenire.it/campo-largo-al-via-il-programma-a-febbraio-le-primarie_115047"},
     {d:"2026-11-05", t:"Il governo impugna la legge veneta sul fine vita; divisione tra i ministri della Lega.", u:"https://www.avvenire.it/politica/il-governo-impugna-la-legge-veneta-sul-fine-vita-la-lega-non-ci-sta-salvini-diserta-e-zaia-rivendica_115369"},
     {d:"2026-11-10", t:"Riprendono ad Abu Dhabi i negoziati Russia–Ucraina con mediazione USA.", u:"https://www.prio.org/comments/1933"},
-    {d:"2026-11-17", t:"Approvata la legge sull'antisemitismo (IHRA) con 147 sì e 93 no; il 18 novembre Emanuele Fiano lascia il PD.", u:"https://www.avvenire.it/politica/il-ddl-antisemitismo-e-legge-via-libera-della-camera_115935"}
+    {d:"2026-11-17", t:"Approvata la legge sull'antisemitismo (IHRA) con 147 sì e 93 no; il 18 novembre Emanuele Fiano lascia il PD.", u:"https://www.avvenire.it/politica/il-ddl-antisemitismo-e-legge-via-libera-della-camera_115935"},
+    {d:"2026-12-10", t:"Ucraina: alla Camera passa la risoluzione unitaria del centrodestra; le opposizioni vanno divise e Conte chiede di inviare solo aiuti umanitari.", u:"https://lespresso.it/c/politica/2026/12/11/aiuti-militari-kiev-divisioni-politica-video/66402"},
+    {d:"2026-12-15", t:"Al G20 di Miami Meloni ribadisce il sostegno a Kiev: a non voler ballare il tango della pace è Putin.", u:"https://www.quotidiano.net/politica/meloni-al-g20-avrei-invitato-zelensky-putin-pace-jfin3n80"},
+    {d:"2026-12-22", t:"Il campo largo trova un'intesa sul programma, senza riferimenti alle armi per l'Ucraina; +Europa si smarca.", u:"https://www.ilpost.it/2026/12/22/campo-largo-accordo-programma-elezioni-politiche-2027/"},
+    {d:"2026-12-23", t:"Inizia la prima di tre tregue di 48 ore tra Russia e Ucraina per le festività.", u:"https://www.quotidiano.net/ultimaora/scatta-la-tregua-di-natale-07b59e43"},
+    {d:"2026-12-24", t:"Salvini: la Lega voterà il decreto Ucraina solo senza nuovi invii di armi fino a fine legislatura. Consiglio dei ministri atteso il 29.", u:"https://it.euronews.com/2026/12/24/ucraina-il-decreto-arriva-in-cdm-maggioranza-e-opposizioni-divise-sulle-armi"}
   ]
 };

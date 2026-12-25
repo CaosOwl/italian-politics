@@ -69,7 +69,7 @@ window.PARTIES = [
     leader: "Angelo Bonelli (Europa Verde) e Nicola Fratoianni (Sinistra Italiana)",
     coalition: "Centrosinistra \"campo largo\" (opposizione)", euGroup: "Verdi/ALE e The Left",
     r2022: 3.6, r2024eu: 6.8, poll: 6.2,
-    summary: "Alleanza rosso-verde e componente più a sinistra del campo largo. Chiede una patrimoniale sui super-ricchi e una \"bolletta sociale\" per l'energia, è contraria al nucleare e agli aiuti militari all'Ucraina ed è stata la forza più netta su Gaza.",
+    summary: "Alleanza rosso-verde e componente più a sinistra del campo largo. Chiede una patrimoniale sui super-ricchi e una \"bolletta sociale\" per l'energia, è contraria al nucleare, ha finora votato contro gli aiuti militari all'Ucraina (a dicembre 2026 ha aperto ad armi solo difensive) ed è stata la forza più netta su Gaza.",
     developments: [
       "Ott 2026 – Presenta il pacchetto energia \"bolletta sociale\" e una proposta di imposta progressiva sui super-ricchi.",
       "Nov 2026 – Bonelli e Fratoianni affermano che senza patrimoniale nel programma non ha senso fare primarie né coalizione."
